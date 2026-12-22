@@ -1,5 +1,5 @@
 ---
-tags: news, bootloader, cyb
+tags: news, bootloader, cyber
 date: 2026-12-21
 ---
 # the token sites say token and name the renamed repositories
